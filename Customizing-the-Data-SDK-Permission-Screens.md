@@ -49,7 +49,7 @@ While it is possible to change the caption of the buttons, it is mandatory to ha
 
 The Cancel button will exit the permission screen and will trigger the OnDataSendingError Callback with status code 100, while the continue button will proceed to the Explanation Screen that will list down the required permissions that must be granted.
 
-[INTRO PICTURE HERE]
+![permission_intro](https://cloud.githubusercontent.com/assets/950812/23344778/6857c8de-fcbd-11e6-9577-c5f60b1029bc.png)
 
 ###Explanation Screen (custom_permissionrationale.xml)
 
@@ -70,7 +70,7 @@ The following LinearLayout viewgroups **must** be present in the custom layout.
 * android:id="@+id/grp_permission_contacts"
 * android:id="@+id/grp_permission_location"
 
-[EXPLANATION PICTURE HERE]
+![permission_explanation](https://cloud.githubusercontent.com/assets/950812/23344780/73188d1c-fcbd-11e6-84a6-ddf2633a9e46.png)
 
 ###Feedback Screen (custom_permissionintro.xml)
 
@@ -83,7 +83,7 @@ The feedback screen also has two buttons, a Back and Continue button, that contr
 
 The Back button will return the user to permission explanation scrren , while the continue button will send the answer to the survey to Lenddo.
 
-[FEEDBACK PICTURE HERE]
+![permission_feedback](https://cloud.githubusercontent.com/assets/950812/23344779/6ea805aa-fcbd-11e6-9e92-9a84f03488ed.png)
 
 ###Thank You Screen (custom_permissionthankyou.xml)
 
@@ -91,6 +91,6 @@ This final screen is only displayed when the single-page survey is submitted in 
 
 * Done button (android:id="@+id/btn_perm_ty_done")
 
-[THANK YOU PICTURE HERE]
+![permisssion_thankyou](https://cloud.githubusercontent.com/assets/950812/23344782/796aca72-fcbd-11e6-8923-bc4d680d2afd.png)
 
  
